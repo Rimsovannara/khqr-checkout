@@ -7,11 +7,22 @@ build a cart, and pay by scanning one code.
 I built it to show the full payment flow end to end, using my own
 [`payway-node`](https://github.com/Rimsovannara/payway-node) SDK on the backend.
 
-**Live demo:** https://rimsovannara.github.io/khqr-checkout/
+**Live demo:** [Open demo](https://rimsovannara.github.io/khqr-checkout/)
 
 The hosted demo has no server behind it, so it runs in a demo mode (no real charge) that
 still walks through the whole flow. Point it at a real PayWay sandbox and the same
 frontend does a genuine KHQR checkout — see [Running with PayWay](#running-with-payway).
+
+<details>
+<summary>On this page</summary>
+
+- [How it works](#how-it-works)
+- [Running locally](#running-locally)
+- [Running with PayWay](#running-with-payway)
+- [Layout](#layout)
+- [Stack](#stack)
+
+</details>
 
 ## How it works
 
